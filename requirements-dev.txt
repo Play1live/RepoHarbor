@@ -8,7 +8,7 @@ charset-normalizer==3.5.2
 coverage==7.17.2
 cyclonedx-python-lib==9.1.0
 defusedxml==0.7.1
-filelock==4.2.10
+filelock==4.3.0
 idna==3.20
 iniconfig==2.3.1
 license-expression==30.4.4
